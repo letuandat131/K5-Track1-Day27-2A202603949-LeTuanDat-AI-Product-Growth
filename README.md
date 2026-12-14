@@ -112,8 +112,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 2. Trả lời sếp (3 dòng)
 
-<!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
-
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · Kích hoạt ghế tuần 2 đang đạt trung bình 44,2% trên 6 khách chạy thử (riêng 3 khách gần nhất P4–P6 chỉ còn 38%, 22%, 15%), màu ĐỎ (cùng với L2 trung vị 41 ngày cũng màu ĐỎ).
+- Luật chạy đầu tiên: Luật 1 (L2 ⏹), vì 4 khách liên tiếp P3–P6 đều vượt ngưỡng đỏ > 21 ngày (41, 52, 67 và >46 ngày), nên sáng thứ Hai tôi dừng nhận thêm khách chạy thử mới trong 2 tuần để dồn đội gỡ kẹt triển khai và chuẩn hoá hồ sơ duyệt an toàn.
+- Tôi sẽ KHÔNG: tiếp tục cho đội sales ký thêm hợp đồng chạy thử mới hay giảm giá gói 120.000đ/ghế để lấy số lượng bù vào phần triển khai đang bị nghẽn.
