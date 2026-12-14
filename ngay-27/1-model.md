@@ -4,14 +4,14 @@ Cách làm: [docs/03](../docs/03-tram-1-mo-hinh.md). Trả lời theo **thực t
 
 ## Ba câu hỏi
 
-- Ai trả tiền: <!-- TODO: ai ký séc, ai bấm thanh toán HÔM NAY? Một cá nhân, một doanh nghiệp, hay một đối tác chia doanh thu? -->
-- Ai dùng: <!-- TODO: ai mở sản phẩm hằng ngày, hằng tuần? Có phải cùng người trả tiền không? -->
-- Chạm người dùng cuối: <!-- TODO: có bên trung gian không? Có thì bạn chạm người dùng cuối qua bề mặt cụ thể nào (app, cuộc gọi, dữ liệu, thương hiệu)? Không có trung gian thì ghi "Không có trung gian" và vì sao -->
+- Ai trả tiền: Doanh nghiệp khách hàng ký hợp đồng năm theo số ghế (120.000đ/ghế/tháng, trung bình 40 ghế).
+- Ai dùng: Nhân viên của doanh nghiệp được cấp ghế (tham gia họp và tạo biên bản AI), khác với người ký duyệt hợp đồng (quản lý/trưởng phòng).
+- Chạm người dùng cuối: Không có trung gian — Harbor Docs bán trực tiếp cho doanh nghiệp và nhân viên đăng nhập sử dụng trực tiếp trên ứng dụng Harbor Docs.
 
 ## Câu chốt loại
 
-- Loại: <!-- TODO: chọn MỘT: B2C / B2B / B2B2C -->
-- Câu chốt: <!-- TODO: một câu có "vì". Mẫu: "Chúng tôi là B2B2C vì tiền đến từ [X], người dùng thật là khách của [X], và chúng tôi chạm được họ qua [bề mặt cụ thể]." -->
+- Loại: B2B
+- Câu chốt: Chúng tôi là B2B vì tiền đến từ hợp đồng năm của doanh nghiệp khách hàng, người dùng thật là nhân viên trong doanh nghiệp đó sử dụng trực tiếp trên phần mềm Harbor Docs mà không qua đối tác trung gian.
 
 ## Bộ chỉ số của mô hình: đo được hay chưa
 
@@ -23,9 +23,11 @@ Chép **mọi** chỉ số trong slide "Bộ chỉ số B2C / B2B / B2B2C" của
 
 | Chỉ số | Trạng thái | Số nằm ở đâu / cần gì để đo |
 |---|---|---|
-| <!-- TODO: tên chỉ số trong deck --> | <!-- TODO --> | <!-- TODO --> |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| Tỷ lệ kích hoạt ghế tuần 2 (`Seat Activation`) | Đo được hôm nay | Bảng sự kiện tạo biên bản họp thật của từng ghế trong app (đối chiếu ngày bàn giao tài khoản ở CRM). |
+| Thời gian tới giá trị đầu tiên (`TTFV`) | Đo được hôm nay | CRM (ngày ký hợp đồng) ghép với log tạo biên bản thật đạt ≥ 50% ghế trong app. |
+| Chi phí AI trên mỗi ghế đang dùng | Đo được hôm nay | Hoá đơn nhà cung cấp API AI (chuyển giọng nói + LLM) chia cho số ghế có phát sinh biên bản thật trong kỳ. |
+| Giờ kỹ sư triển khai mỗi khách | Đo được hôm nay | Bảng chấm công / ticket triển khai của đội kỹ sư; mốc tham chiếu ở Khối 1 (24 giờ / khách). |
+| Tỷ lệ giữ ghế hoạt động theo tháng | Chưa đo được, làm được trong 2 tuần | Cần gắn cờ lọc bỏ tài khoản mở xem lại biên bản cũ để chỉ đếm ghế tạo ≥ 4 biên bản thật/30 ngày. |
+| Tỷ lệ giữ chân doanh thu thuần (`NRR`) | Chưa biết cách đo | Hợp đồng ký theo chu kỳ 12 tháng nên trong tháng đầu chưa có đợt gia hạn thật để đo chính xác. |
+| Biên lợi nhuận gộp (`Gross Margin`) | Đo được hôm nay | Bảng doanh thu định kỳ tháng trừ tổng hoá đơn API AI; định mức tham chiếu tại Khối 1. |
+| Thời gian hoàn vốn CAC + triển khai | Đo được hôm nay | Khối 1 (`CAC 35tr + triển khai 12tr = 47tr`) chia cho lãi gộp thực tế mỗi khách mỗi tháng. |
